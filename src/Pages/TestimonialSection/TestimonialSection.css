@@ -1,0 +1,136 @@
+.testimonial-wrapper {
+  width: 100%;
+  padding: 30px 0 60px;
+}
+
+.testimonial-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.testimonial-title span {
+  color: #00aaff;
+}
+
+.card-block {
+  width: 70%;
+  margin: 20px auto;  
+  position: relative;
+}
+
+.card-block.left { text-align: left; }
+.card-block.right { text-align: right; }
+
+.card-name {
+  font-size: 32px;     
+  font-weight: 700;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 3;
+}
+
+.orange { color: #ffb15c; }
+.pink   { color: #ff7bbb; }
+.teal   { color: #55bfc5; }
+.blue   { color: #6ac4ff; }
+.purple { color: #b28bff; }
+
+.card-bg {
+  position: absolute;
+  width: 45%;              
+  height: 18px;         
+  bottom: -10px;           
+  border-radius: 0 0 14px 14px;
+  z-index: 1;
+  transform: rotate(-1deg);
+}
+
+.bg-orange { background: #ffe9d2; }
+.bg-pink   { background: #ffd6e9; }
+.bg-teal   { background: #d6f1f4; }
+.bg-blue   { background: #d6eaff; }
+.bg-purple { background: #eadcff; }
+
+.card-block.left .card-bg { left: 0; }
+.card-block.right .card-bg { right: 0; }
+
+.card-box {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  width: 45%;             
+  padding: 25px 30px;      
+  border-radius: 18px;
+  font-size: 18px;        
+  color: #444;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.card-block.left .card-box { margin-right: auto; }
+.card-block.right .card-box { margin-left: auto; }
+
+.sub {
+  margin-top: 8px;
+  font-size: 15px;        
+  color: #666;
+}
+
+
+@media (max-width: 480px) {
+
+  .testimonial-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 10px 10px 50px;
+  }
+
+  .testimonial-title {
+    grid-column: span 2;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .card-block {
+    text-align: center !important;
+    margin: 0 !important;
+    position: relative;
+  }
+
+  .card-name {
+    font-size: 18px;
+    margin-bottom: 8px;
+    padding: 0 4px;
+  }
+
+  .card-box {
+    width: 100%;
+    padding: 14px 14px;
+    font-size: 14px;
+    border-radius: 14px;
+    margin: 0 auto;
+  }
+  .card-bg {
+    width: 70%;
+    height: 8px;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 0 0 10px 10px;
+  }
+
+  .sub {
+    font-size: 12px;
+  }
+
+
+  .card-block:nth-child(7) {
+  
+    grid-column: span 2;
+    width: 70%;
+    margin: 0 auto;
+  }
+}

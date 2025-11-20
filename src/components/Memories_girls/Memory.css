@@ -1,0 +1,101 @@
+.memory-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px; 
+}
+
+.memory-box {
+  width: 90%;
+  background: #d7f1ff;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 35px 50px;
+  overflow: hidden;
+}
+
+.memory-left img {
+  height: 360px;    
+  object-fit: contain;
+  margin-left: 20px;
+}
+
+.memory-right h1 {
+  font-size: 44px;    
+  font-weight: 600;
+  color: #585858;
+  line-height: 1.1;
+}
+
+.memory-right span {
+  color: #00aaff;
+  font-size: 62px;   
+}
+
+.zo-club-btn {
+  margin-top: 22px;
+  background: #00aaff;
+  color: white;
+  font-size: 22px;   
+  padding: 12px 30px; 
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.zo-club-btn:hover {
+  background: #008ad6;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 480px) {
+
+  .memory-box {
+    flex-direction: column;
+    padding: 22px 14px;
+    text-align: center;
+    border-radius: 16px;
+    gap: 12px;
+  }
+
+  .memory-left img {
+    width: 70%;
+    height: auto;             
+    margin: 0 auto;
+  }
+
+  .memory-right {
+    max-width: 100%;
+  }
+
+  .memory-right h1 {
+    font-size: 22px;
+    margin-top: 10px;
+    line-height: 1.3;
+  }
+
+  .memory-right span {
+    font-size: 34px;
+  }
+
+  .zo-club-btn {
+    padding: 8px 20px;
+    font-size: 16px;
+    margin-top: 14px;
+    border-radius: 8px;
+  }
+}

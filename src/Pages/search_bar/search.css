@@ -1,0 +1,321 @@
+/* =======================
+   LEFT POPUP OVERLAY
+======================= */
+.filter-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(1px);
+  z-index: 900;
+}
+
+/* =======================
+   LEFT POPUP DRAWER
+======================= */
+.filter-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 80%;                /* 🔥 Increase drawer width */
+  max-width:69%;          /* 🔥 Keep limit like Zolo */
+  height: 100vh;
+  background: #ffffff;
+  z-index: 999;
+  box-shadow: 4px 0px 20px rgba(0,0,0,0.15);
+  transform: translateX(-100%);
+  animation: drawerSlideIn 0.35s ease forwards;
+  overflow-y: auto;
+  padding-bottom: 40px;
+  border-radius: 0 20px 20px 0;
+}
+
+/* Slide animation */
+@keyframes drawerSlideIn {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+/* Close button */
+.filter-close {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* =======================
+   WRAPPER
+======================= */
+.filter-wrapper {
+  width: 100%;
+  padding: 40px 35px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+/* =======================
+   TITLE
+======================= */
+.filter-title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.filter-title .city-select {
+  color: #009dff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* =======================
+   CITY DROPDOWN LIKE ZOLO
+======================= */
+.city-select {
+  color: #009dff;
+  cursor: pointer;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.city-dropdown {
+  position: absolute;
+  top: 135px;  /* adjust if title height different */
+  left: 55px;  /* align under text */
+  width: 260px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+  padding: 10px 0;
+  z-index: 2000;
+  animation: fadeCity 0.2s ease;
+}
+
+@keyframes fadeCity {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.city-dropdown-item {
+  padding: 14px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.city-dropdown-item:hover {
+  background: #f3f6ff;
+}
+
+/* =======================
+   FILTER TABS
+======================= */
+.filter-tabs {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+/* =======================
+   COLIVING / STUDENT
+======================= */
+.filter-option {
+  background: #d8f1f6;
+  padding: 16px 30px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.25s ease;
+}
+
+.filter-option.active {
+  border-color: #009dff;
+}
+
+.tick {
+  font-size: 20px;
+  color: #00aaff;
+}
+
+.new-tag {
+  background: #ffd000;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+/* =======================
+   FILTER BOXES
+======================= */
+.filter-box {
+  padding: 16px 28px;
+  border-radius: 14px;
+  background: #fde4c9;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.join-box {
+  background: #ffd4dd;
+}
+
+.amenity-box {
+  background: #e7ddff;
+}
+
+/* =======================
+   DROPDOWN / POPUPS
+======================= */
+.dropdown-box {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  background: #fff;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.18);
+  border-radius: 14px;
+  padding: 12px 0;
+  width: 230px;
+  z-index: 1500;
+  animation: fadeDropdown 0.25s ease;
+}
+
+@keyframes fadeDropdown {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.dropdown-item {
+  padding: 14px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f4f4f4;
+}
+
+/* Amenities Grid */
+.dropdown-box.amenities {
+  width: 260px;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.dropdown-box.amenities .dropdown-item {
+  background: #f4f4f4;
+  border-radius: 10px;
+  text-align: center;
+  padding: 12px;
+}
+
+/* =======================
+   CALENDAR POPUP
+======================= */
+.calendar-popup {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  background: #fff;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.18);
+}
+
+/* =======================
+   INPUT FIELDS
+======================= */
+.filter-label {
+  font-size: 19px;
+  font-weight: 600;
+  margin-top: 28px;
+  margin-bottom: 10px;
+}
+
+.filter-input {
+  width: 100%;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #dcdcdc;
+  background: #fafafa;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.filter-input:focus {
+  border-color: #009dff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0,157,255,0.4);
+}
+
+/* =======================
+   HOT LOCATION TAGS
+======================= */
+.location-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.location-tag {
+  padding: 10px 16px;
+  background: #f3f3f3;
+  border-radius: 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.location-tag:hover {
+  background: #e7e7e7;
+}
+
+/* =======================
+   SEARCH BUTTON
+======================= */
+.filter-search-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 16px;
+  background: #009dff;
+  border: none;
+  border-radius: 14px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 480px) {
+  .filter-drawer {
+    width: 100%;
+    max-width: none;
+  }
+
+  .filter-wrapper {
+    padding: 20px;
+  }
+
+  .filter-title {
+    font-size: 26px;
+  }
+}
